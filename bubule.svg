@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 330">
+<defs>
+ <radialGradient id="body" cx="34%" cy="24%" r="78%"><stop stop-color="#e4ffff"/><stop offset=".16" stop-color="#83e9f4"/><stop offset=".42" stop-color="#478ed5"/><stop offset=".7" stop-color="#6558b8"/><stop offset="1" stop-color="#25265d"/></radialGradient>
+ <radialGradient id="glow"><stop stop-color="#a9faff" stop-opacity=".85"/><stop offset="1" stop-color="#9b74e8" stop-opacity="0"/></radialGradient>
+ <radialGradient id="eye" cx="30%" cy="22%"><stop stop-color="#fff"/><stop offset=".22" stop-color="#d8ffff"/><stop offset=".5" stop-color="#6bd7f2"/><stop offset=".8" stop-color="#4a4b9d"/><stop offset="1" stop-color="#171a45"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="10"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<ellipse cx="180" cy="292" rx="112" ry="17" fill="#6ba6ff" opacity=".18" filter="url(#blur)"/>
+<!-- fluid nebula tendrils, continuous with the body -->
+<path d="M92 142 C55 116 49 76 72 49 C84 34 106 40 112 57 C118 75 96 87 108 105 C119 121 142 112 151 94 C158 78 144 54 160 39 C178 22 199 40 193 60 C188 79 172 91 183 111 C194 131 224 124 237 105 C248 89 237 67 251 54 C267 39 288 54 280 75 C272 97 253 111 269 132 C282 148 303 138 314 122 C328 102 344 116 338 138 C331 165 306 182 282 178 L76 184 C54 177 43 159 53 145 C62 133 77 135 92 142Z" fill="url(#body)" opacity=".96"/>
+<path d="M104 139 C78 119 79 88 91 68 M171 119 C149 96 170 70 177 55 M250 130 C233 109 260 85 270 68 M286 156 C311 148 320 133 325 121" fill="none" stroke="#a9faff" stroke-width="9" stroke-linecap="round" opacity=".32" filter="url(#shadow)"/>
+<ellipse cx="180" cy="183" rx="139" ry="119" fill="url(#body)"/>
+<ellipse cx="132" cy="134" rx="70" ry="56" fill="url(#glow)" opacity=".8"/>
+<path d="M67 205 C92 254 143 282 195 276 C245 271 284 238 297 199" fill="none" stroke="#a8f5ff" stroke-width="5" opacity=".22" stroke-linecap="round"/>
+<ellipse cx="126" cy="179" rx="34" ry="39" fill="url(#eye)"/><ellipse cx="234" cy="179" rx="34" ry="39" fill="url(#eye)"/>
+<ellipse cx="116" cy="165" rx="10" ry="12" fill="#fff" opacity=".92"/><ellipse cx="224" cy="165" rx="10" ry="12" fill="#fff" opacity=".92"/>
+<circle cx="139" cy="190" r="5" fill="#b9faff" opacity=".8"/><circle cx="247" cy="190" r="5" fill="#b9faff" opacity=".8"/>
+<ellipse cx="100" cy="222" rx="26" ry="13" fill="#e69bdc" opacity=".18" filter="url(#blur)"/><ellipse cx="260" cy="222" rx="26" ry="13" fill="#e69bdc" opacity=".18" filter="url(#blur)"/>
+</svg>
