@@ -1,0 +1,9 @@
+{
+  "name": "Bubule",
+  "short_name": "Bubule",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1024",
+  "theme_color": "#10152d",
+  "icons": []
+}
